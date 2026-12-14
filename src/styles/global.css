@@ -35,3 +35,30 @@
 	}
 }
 
+h1, h2 {
+	/* font-family: 'Tanker', sans-serif; */
+	/* font-family: 'Bebas Neue', sans-serif; */
+		/* font-family: 'Zodiak', serif; */
+		/* font-family: 'Quilon', sans-serif; */
+		font-family: 'Teko', sans-serif;
+		font-weight: 600;
+
+	/* letter-spacing: 0.2rem; */
+}
+h1 {
+	font-size: 4em;
+}
+h2{
+	font-size: 2em;
+}
+
+
+body {
+	/* font-family: 'Zodiak', serif; */
+	font-family: 'Recia', serif;
+}
+
+a {
+	font-family: 'Teko', sans-serif;
+
+}
